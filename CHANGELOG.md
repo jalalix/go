@@ -1,6 +1,7 @@
 # Release Notes
 All notable changes to this package will be documented in this file.
 
+## v0.2.1
 - Corrected the MIT license copyright holder and year
 
 ## v0.2.0
