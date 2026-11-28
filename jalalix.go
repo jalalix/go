@@ -1,6 +1,6 @@
 // Package jalalix is a Jalali (Persian / Shamsi) calendar library.
 //
-// Algorithm matches @jalalix/typescript@0.9.0: base date 1348/10/11 (= 1970-01-01),
+// Algorithm matches @jalalix/typescript@0.9.1: base date 1348/10/11 (= 1970-01-01),
 // leapYearDivision = 0.24219858156.
 //
 // Method names are idiomatic Go (Create, ParseJalali, Format, …). TypeScript
